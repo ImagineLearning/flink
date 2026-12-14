@@ -68,6 +68,9 @@
     "ts-node": "^10.4.0",
     "typescript": "~5.8.3"
   },
+  "overrides": {
+    "vite": "7.3.8"
+  },
   "lint-staged": {
     "**/*.{ts,html}": [
       "eslint --fix"
